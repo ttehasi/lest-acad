@@ -1,0 +1,53 @@
+{% extends "stats.html" %}
+
+{% block nameofenemy %}
+
+<div>
+    Твой враг в этом бою - {{ plaer.enemy.name }}
+</div>
+
+{% endblock %}
+
+{% block res %}
+
+<form action="{{ url_for('restart') }}" method="post"  onsubmit="return confirm('Вы уверены, что хотите перезапустить? Это действие сбросит весь ваш прогрес персонажа и его нелязя отменить.');">
+   <input type="submit"  value="Перезапуск">
+</form>
+
+{% endblock  %}
+
+{% block fight %}
+
+<div>
+    {{ text }}
+</div>
+
+{% endblock %}
+
+{% block dalee %}
+
+ <form action="{{ url_for('opt_attaker') }}" method="post">
+    <input type="hidden" name="attaker" value="{{ next_attaker }}">
+    <input type="hidden" name="goal" value="{{ next_goal }}">
+    <input style="height: 40px; width: 120px;" type="submit" value="Далее">
+</form>
+
+{% endblock  %}
+
+{% block statenemy %}
+<div>
+    <table style="margin-left: 100%;">
+        <td>
+            <img src="{{ plaer.enemy.img }}" alt="" style="border-radius: 50%;" width='180' height='180'>
+        </td>
+        <td style="white-space: nowrap;">
+            {{ plaer.enemy.name }}
+            <div>здоровье: {{ plaer.enemy.helth }}</div>
+            <div>урон: {{ plaer.enemy.damage }}</div>
+            <div>сила: {{ plaer.enemy.power }}</div>
+            <div>ловкость: {{ plaer.enemy.agility }}</div>
+            <div>выносливость: {{ plaer.enemy.stamina }}</div>
+        </td>
+    </table>
+</div>
+{% endblock  %}

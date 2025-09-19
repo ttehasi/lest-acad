@@ -1,16 +1,14 @@
-<!DOCTYPE html>
+{% extends "layout.html" %}
 
-<html lang="ru">
-<head>
-
-<meta charset="UTF-8">
-
-<title> Пример простой страницы html</title>
-</head>
-
-<body>
-
-Я НЕРЕАЛЬНО КРУТ И МОЙ РЕСПЕКТ БЕЗ МЕРЫ :)
-</body>
-
-</html>
+{% block content %}
+<div style="margin-left: 100%;">
+<form action="/" method="post">
+    <select name="select" style=" width: 200px; height: 30px; font-size: 20px;">
+        <option value="varvar">Варвар</option>
+        <option value="voin">Воин</option>
+        <option value="razboi">Разбойник</option>
+    </select>
+    <input type="submit" style="font-size: 20px; height: 30px;  " value="Выбрать">
+</form>
+</div>
+{% endblock %}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="width: 50vw; background-image: url(https://wow.zamimg.com/uploads/screenshots/normal/844507-.jpg); font-size: 32px; color: aliceblue;">
+    <div style="text-align: center;">
+        {% block nameofenemy %}{% endblock %}
+    </div>
+    <div>
+        {% block res %}{% endblock  %}
+    </div>
+    <div>
+        <table>
+            <td>
+                <table>
+                    <td style="padding-top: 60%;">{% block content %}{% endblock %}</td>
+                    <td style="visibility: hidden;">sdcsc</td>
+                    <td style="visibility: hidden;">sdcsc</td>
+                    <td style="visibility: hidden;">sdcsc</td>
+                    <td style="visibility: hidden;">sdcsc</td>
+                    <td>{% block fight %}{% endblock %}</td>
+                </table>
+            </td>
+            <td style="padding-top: 40%;">
+                {% block dalee %}{% endblock  %}
+               
+            </td>
+            <td style="padding-top: 36%;">
+                {% block statenemy %}{% endblock  %}
+            </td>
+        </table>
+    </div>
+</body>
+</html>
