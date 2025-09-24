@@ -1,0 +1,20 @@
+{% extends "fight.html" %}
+
+{% block dalee %}
+{% if plaer.count_win == 5 %}
+
+{% else %}
+<form action="{{ url_for('change_class') }}" method="post" onsubmit="return confirm('Хорошо подумал? Сменить класс еще раз можно будет только при победе над следующим противником.');">
+    <select name="select" style=" width: 200px; height: 30px; font-size: 20px;">
+        <option value="varvar">Варвар</option>
+        <option value="voin">Воин</option>
+        <option value="razboi">Разбойник</option>
+    </select>
+    <input type="submit" style="font-size: 20px; height: 30px;" value="Выбрать">
+</form>
+{% endif %}
+{% endblock  %}
+
+{% block statenemy %}{% endblock  %}
+
+{% block nameofenemy %}{% endblock  %}

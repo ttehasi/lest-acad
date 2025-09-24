@@ -13,7 +13,7 @@ class Goblin:
         self.agility = 1
         self.stamina = 1
         self.damage = self.power + self.weapon_damage
-        self.after_win = Dagger
+        self.after_win = Dagger()
 
     def __str__(self):
         return self.name
@@ -29,7 +29,7 @@ class Skeleton(Goblin):
         self.agility = 2
         self.stamina = 1
         self.damage = self.power + self.weapon_damage
-        self.after_win = Club
+        self.after_win = Club()
 
 
 class Slime(Goblin):
@@ -42,7 +42,7 @@ class Slime(Goblin):
         self.agility = 1
         self.stamina = 2
         self.damage = self.power + self.weapon_damage
-        self.after_win = Spear
+        self.after_win = Spear()
 
 
 class Ghost(Goblin):
@@ -55,7 +55,7 @@ class Ghost(Goblin):
         self.agility = 3
         self.stamina = 1
         self.damage = self.power + self.weapon_damage
-        self.after_win = Sword
+        self.after_win = Sword()
 
 
 class Golem(Goblin):
@@ -68,7 +68,7 @@ class Golem(Goblin):
         self.agility = 1
         self.stamina = 3
         self.damage = self.power + self.weapon_damage
-        self.after_win = Axe
+        self.after_win = Axe()
 
 
 class Dragon(Goblin):
@@ -81,4 +81,4 @@ class Dragon(Goblin):
         self.agility = 3
         self.stamina = 3
         self.damage = self.power + self.weapon_damage
-        self.after_win = LegendSword
+        self.after_win = LegendSword()

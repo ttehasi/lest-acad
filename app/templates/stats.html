@@ -9,14 +9,17 @@
     }
     
     .hidden-div {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        padding: 10px;
-        z-index: 100;
-        min-width: 200px;
-    }
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 100%; /* Появляется справа от родителя */
+    margin-left: 15px; /* Небольшой отступ от текста */
+    transform: translateY(-20%);
+    padding: 10px;
+    z-index: 100;
+    min-width: 200px;
+}
+
     
     .hover-text:hover .hidden-div {
         display: block;
@@ -29,6 +32,7 @@
         </td>
         <td style="white-space: nowrap;">
             Статы:
+            <div>уровень: {{ plaer.level }}</div>
             <div>здоровье: {{ plaer.helth }}</div>
             <div>урон: {{ plaer.damage }}</div>
             <div>сила: {{ plaer.power }}</div>

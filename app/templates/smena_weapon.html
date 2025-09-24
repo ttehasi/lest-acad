@@ -1,0 +1,30 @@
+{% extends "win.html" %}
+
+{% block dalee %}
+
+<table>
+    <td>
+        <form action="{{ url_for('weap') }}" method="post">
+            <input name="Yes" type="submit"  value="Не беру">
+        </form>
+    </td>
+    <td>
+        <form action="{{ url_for('weap') }}" method="post">
+            <input name="Yes" type="submit" value="Беру">
+        </form>
+    </td>
+</table>
+
+{% endblock  %}
+
+{% block fight %}
+
+{{ text1 }}
+
+<div class="hover-text">{{ plaer.enemy.after_win.name }}
+    <div class="hidden-div">урон: {{ plaer.enemy.after_win.damage }}</div>
+</div>
+
+{{ text2 }}
+
+{% endblock  %}
