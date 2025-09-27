@@ -1,7 +1,7 @@
 import random
 
 from fastapi import FastAPI, Form, Request
-from fastapi.responses import HTMLResponse, RedirectResponse
+from fastapi.responses import FileResponse, HTMLResponse, RedirectResponse
 
 from app.jinja2_settings import templates
 from app.models.enemy import Dragon, Ghost, Goblin, Golem, Skeleton, Slime
@@ -175,3 +175,8 @@ def change_class(request: Request, select: str = Form(...)):
         "smena_weapon.html",
         {"request": request, "plaer": new_plaer, "text1": text1, "text2": text2},
     )
+
+
+@app.get("/docum")
+def doc(request: Request):
+    return FileResponse("/../Тестовое_задание_Программирование_M8eiC2f.pdf")
